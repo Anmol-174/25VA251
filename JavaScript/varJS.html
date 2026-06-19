@@ -1,112 +1,94 @@
- <!DOCTYPE html>
- <html lang="en">
- <head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
- </head>
- <body>
+    <title>Var Data Value Types in JS</title>
+</head>
+<body>
     <script>
-        // JS Data value type in JS
-        //Primitive single value variable are immuitate
-        // string , number , boolean , Undefined, Null , symbol
-        var myName = "Anmol";
+        // JS Data Value Types in JS
+        //Primitive - single value variables which are immutalbe
+        // String, Number, Boolean, Undefined, Null, BigInt, Symbol
+        // String
+        var myName="Anuj Gupta";
         console.log(myName);
         console.log(typeof(myName));
 
-        //NUMBER
-        var myMob=7266953302;
-        console.log(myName + "mobile number is " + myMob);
+        // number
+        var myMob=9919741137;
+        console.log(myName + " mobile number is " + myMob);
 
-        //BOOLEAN
-        var isMarried = false;
-        console.log(myName + "is Married ?" + isMarried);
+        // Boolean
+        var isMarried=false;
+        console.log(myName + " is married ? " + isMarried);
 
-        //Undefined
-        var myEmail;
-        console.log(myEmail);
-        console.log(typeof(myEmail));
+        //Undefined 
+         var myEmail;
+         console.log(myEmail);
+         console.log(typeof(myEmail));
 
-        // Null
-        var myAddress=null;
-        console.log(myAddress);
-        console.log(typeof(myAddress));
+         // null
+         var myAddress=null;
+         console.log(myAddress);
+         console.log(typeof(myAddress));
+         // Bigint
+         var myVal=BigInt(79767967876986786786878678);
+         console.log(myVal);
+         console.log(typeof(myVal));
+         // Symbol
 
-        //Bignit
+         var name1=Symbol("Anuj");
+         var name2=Symbol("Anuj");
+         console.log(name1==name2);
 
-        var myBal= BigInt(7038612071008);
-        console.log(myBal);
-        console.log(typeof(myBal));
+        //Refrence(object) typed==mutable in memory and keeps values in pair
+        // object, function, array
 
-        //Symbol
-        var name1= Symbol("anmol");
-        var name2=Symbol("anmol");
-        console.log(name1==name2);
+        // objects are defined in pair of key and its value.
 
-        //Refrence(object) typed==mutable in memory and keeps value in pair
-        //object, function, array
+        let myInfo={
+         name:"Anmol", 
+         age:19, 
+         isMarried:false, 
+         mob:99145351137, 
+         add:null, 
+         branch:"CSE", 
+         section:15
+        };
+        console.log(myInfo);
+        console.log(myInfo.name); // access object's key i.e. name
+        // object length
 
-        //Objects are defined in pair of keys and its value.
-        //objects ke liye curly bracket use krte h
-         let myInfo={
-            name:"Blackie",
-            age:19,
-            isMarried:false,
-            mob:7266953302,
-            add:null,
-            branch:"CSE",
-            section:15
-
+        let keys = Object.keys(myInfo);
+        console.log("myInfo object lenghth " + keys.length);
         
+        // funtion - block of code that performs particuler task
+function cal(){
+    var num1=45;
+    var num2=40;
+    var res=num1+num2;
+    console.log("Additon of two numbers is " + res);
+    console.log(typeof(cal));
+}
+cal();
 
-         };
-         console.log(myInfo);
-         console.log(myInfo.name);  // acces objects key i.e name etc
+// array - collection of any data types in JS
 
-         // Object length 
-         let keys = Object.keys(myInfo);
-         console.log("myInfo object length " + keys.length);
+// for similar data types
+let studentList=["Ashu", "Anuj", "Vishnu", "Vishal", "Rahul"];
+console.log(studentList[1]);
 
+// for any data types
+let ashuInfo=["Ashu Yadav", 19, false, null, "CSE", 15];
+console.log(ashuInfo[1]);
+console.log(typeof(ashuInfo));
 
-
-         // function - block of code that perfoms particular task
-         function cal() {
-         var num1=27;
-         var num2= 9;
-         var res= num1 +num2;
-         console.log("Addition of two numbers is" + res);
-         console.log(typeof(cal));
-         }
-         cal();
-
-         //array - collection of any data type in JS
-
-         // for similar data types
-         let studentList=["Anmol", "Blackie", "Sarpanch", "Munna"];
-         console.log(studentList[1]);
-
-         //for any data types
-         let anmolInfo=["ANMOL" , 19 , false ,null , "CSE" ,15];
-         console.log(anmolInfo[1]);
-         console.log(typeof(anmolInfo));
-         
-         // to ittrate array member
-
-         for(let i=0; i<anmolInfo.length; i++){
-            console.log(anmolInfo[i]);
-         }
-
-         
-
-
-        
-
-         
-
-
-
+// to iterate array member
+for(let i=0; i<ashuInfo.length;i++){
+    console.log(ashuInfo[i]);
+}
 
     </script>
-    
- </body>
- </html>
+</body>
+</html>
